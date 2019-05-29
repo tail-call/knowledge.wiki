@@ -1,0 +1,7 @@
+# git
+
+## Stash cheatsheet
+
+    $ git stash # Stash unstaged changes
+    $ git stash apply # Unstash stashed unstages changes
+    $ git stash branch my-new-branch # Unstash into particular branch
