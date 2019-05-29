@@ -4,3 +4,4 @@ Welcome to tail-call's personal knowledge base! If you think I missed to provide
 
 * [Emacs](Emacs)
 * [*sh and Unix](*sh-and-Unix)
+* [git](git)
