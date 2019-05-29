@@ -4,3 +4,6 @@
 There's a [Firejail](https://firejail.wordpress.com/) utility for Linux that allows you to run programs in an overlay filesystem in which programs may change any files, but any changes are only saved within that overlay. It's also very easy to use:
 
     $ firejail --overlay ./very-suspicious-program.sh
+
+## CheckInstall
+There's a tool called [CheckInstall](https://wiki.debian.org/CheckInstall) that automagically creates `.deb`/`.rpm`/`.tgz` packages from your install scripts. I never used it personally, so I don't know how well does it work.
