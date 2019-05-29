@@ -6,3 +6,4 @@ Welcome to [tail-call](/tail-call)'s personal knowledge base! If you think I for
 * [git](git)
 * [Javascript](Javascript)
 * [*sh and Unix](*sh-and-Unix)
+* [MacOS, Xcode, and Swift](MacOS,-Xcode,-and-Swift)
