@@ -3,5 +3,6 @@ Welcome to [tail-call](/tail-call)'s personal knowledge base! If you think I mis
 ## Navigation
 
 * [Emacs](Emacs)
-* [*sh and Unix](*sh-and-Unix)
 * [git](git)
+* [Javascript](Javascript)
+* [*sh and Unix](*sh-and-Unix)
