@@ -13,3 +13,9 @@ let socket = require("socket.io-client")("http://www.example.com", { extraHeader
 
 ## Javascript remote debugging
 There's a service for that: https://console.re/
+
+## Node: require JSON
+Yes, you may require JSON.
+```javascript
+const data = require('./data.json');
+```
