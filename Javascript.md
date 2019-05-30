@@ -10,3 +10,6 @@ I _(very carefully)_ measured that `'' + something` is 5% faster than `String(so
 ```javascript
 let socket = require("socket.io-client")("http://www.example.com", { extraHeaders: { Cookie: "foo=bar; baz=qux" }})
 ```
+
+## Javascript remote debugging
+There's a service for that: https://console.re/
