@@ -5,3 +5,8 @@ I _(very carefully)_ measured that `'' + something` is 5% faster than `String(so
 
 ## Node: require cyclic dependencies
 `require()` returns `{}` when requiring a cyclically dependent module. I'd rather have a warning.
+
+## socket.io custom headers
+```javascript
+let socket = require("socket.io-client")("http://www.example.com", { extraHeaders: { Cookie: "foo=bar; baz=qux" }})
+```
