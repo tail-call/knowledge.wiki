@@ -9,6 +9,6 @@ There's a [Firejail](https://firejail.wordpress.com/) utility for Linux that all
 There's a tool called [CheckInstall](https://wiki.debian.org/CheckInstall) that automagically creates `.deb`/`.rpm`/`.tgz` packages from your install scripts. I never used it personally, so I don't know how well does it work.
 
 ## sed in-place
-You may edit a file in-place with `-i` flag. The `-i` flag accepts a parameter that is a backup suffix so you don't lose old file's content.
+`sed(1)` may edit a file in-place with `-i` flag. The `-i` flag accepts a parameter that is a backup suffix so you don't lose old file's content.
 
     $ sed -i bak 's/foo/bar/g' *
