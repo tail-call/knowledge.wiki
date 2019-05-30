@@ -8,4 +8,4 @@
 
 ## List all remote branches
 
-    $ git ls-remote —heads origin
+    $ git ls-remote --heads origin
