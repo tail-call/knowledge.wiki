@@ -1,5 +1,8 @@
 # MacOS, Xcode, and Swift
 
+## Xcode stuck at "Authenticating with the App Store" on app upload
+Try everything from [this SO question](https://stackoverflow.com/questions/22443425/application-loader-stuck-at-authenticating-with-the-itunes-store-when-uploadin) until it starts working.
+
 ## urlencode string
 There's a default String method for that:
 ```swift
