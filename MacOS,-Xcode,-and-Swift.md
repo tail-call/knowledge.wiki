@@ -10,4 +10,4 @@ There's a default String method for that:
 ```
 
 ## Useful links
-o http://www.openradar.me/ – community bug tracker for Apple products since they don't have their own that's public
+* http://www.openradar.me/ – community bug tracker for Apple products since they don't have their own that's public
