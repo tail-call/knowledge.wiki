@@ -9,3 +9,6 @@ I also prefer having details hidden by default, hence [this line](/tail-call/.em
 ```elisp
 (add-hook 'dired-mode-hook 'dired-hide-details-mode)
 ```
+
+## Edit file names in dired
+`C-x C-q`. Handy for renaming a bunch of files.
