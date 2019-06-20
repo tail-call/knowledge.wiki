@@ -1,5 +1,8 @@
 # MacOS, Xcode, and Swift
 
+## "There was an error sending data to the itunes app store. Scheduling restart shortly" during iOS app upload
+Don't worry! Just wait and it will come away.
+
 ## -temp-caseinsensitive-rename in Bundle Identifier
 See [this SO question](https://stackoverflow.com/questions/12820022/temp-caseinsensitive-rename-in-bundle-identifier).
 
