@@ -1,2 +1,1 @@
-
-***
+![Picture of a cartoon pony unicorn wearing glasses](http://www.equestria-tcc.ru/img/actors/moondancer.png)
