@@ -2,6 +2,7 @@ Welcome to [tail-call](/tail-call)'s personal knowledge base! If you think I for
 
 ## Topics
 
+* [General Programming](General-Programming)
 * [Emacs](Emacs)
 * [git](git)
 * [Javascript](Javascript)
