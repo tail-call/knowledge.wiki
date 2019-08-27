@@ -17,7 +17,7 @@ There's a default String method for that:
 
 ## When your custom views won't work
 https://vk.com/wall-129985061_162
-[PNG version](https://github.com/tail-call/knowledge-base/blob/master/img/fixing-nsview.png?raw=true)
+{ [PNG dump](https://github.com/tail-call/knowledge-base/blob/master/img/fixing-nsview.png?raw=true) }
 
 ## Useful links
 * http://www.openradar.me/ – community bug tracker for Apple products since they don't have their own that's public
