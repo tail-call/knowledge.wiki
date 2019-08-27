@@ -15,6 +15,9 @@ There's a default String method for that:
 "String with ch@r/\\ct#rs y()u wish to encode".addingPercentEncoding(withAllowedCharacters: .urlHostAllowed)!
 ```
 
+## When your views won't work
+https://vk.com/wall-129985061_162
+
 ## Useful links
 * http://www.openradar.me/ – community bug tracker for Apple products since they don't have their own that's public
 
