@@ -15,7 +15,7 @@ There's a default String method for that:
 "String with ch@r/\\ct#rs y()u wish to encode".addingPercentEncoding(withAllowedCharacters: .urlHostAllowed)!
 ```
 
-## When your views won't work
+## When your custom views won't work
 https://vk.com/wall-129985061_162
 
 ## Useful links
