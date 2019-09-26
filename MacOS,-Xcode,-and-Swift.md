@@ -26,7 +26,7 @@ https://vk.com/wall-129985061_162
 ## Why string concatenation is bad
 Apparently it may [affect compiler performance](https://stackoverflow.com/questions/39455123/how-to-avoid-force-unwrapping-a-variable#comment66231724_39455186) if overdone.
 
-## GitHub repose
+## GitHub repos
 * [Clickable links in NSTextField that we deserve](https://github.com/15458434/LinkInNSTextField)
 
 ## Stackoverflow answers
