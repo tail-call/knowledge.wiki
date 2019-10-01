@@ -21,6 +21,7 @@ https://vk.com/wall-129985061_162
 
 ## Useful links
 * http://www.openradar.me/ – community bug tracker for Apple products since they don't have their own that's public
+* http://awesomeios.com/ – list of cool libraries and services
 
 
 ## Why string concatenation is bad
