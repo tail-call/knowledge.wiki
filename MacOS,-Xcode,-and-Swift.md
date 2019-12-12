@@ -40,3 +40,5 @@ Apparently it may [affect compiler performance](https://stackoverflow.com/questi
 * [Using The Responder Chain](https://useyourloaf.com/blog/using-the-responder-chain/)
 * [Debugging EXC_BAD_ACCESS](https://habr.com/ru/post/90725/)
 * [Disposing RxSwift’s Memory Leaks](https://medium.com/gett-engineering/disposing-rxswifts-memory-leaks-6ceb73162170) – Pay extra attention to `UITableViewCell` example
+* [Realm Lightweight Migration
+](https://medium.com/@shenghuawu/realm-lightweight-migration-4559b9920487)
