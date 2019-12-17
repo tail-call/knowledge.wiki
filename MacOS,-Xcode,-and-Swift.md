@@ -33,6 +33,7 @@ Apparently it may [affect compiler performance](https://stackoverflow.com/questi
 ## Stackoverflow answers
 * [How can I extend typed Arrays in Swift?](https://stackoverflow.com/a/33557647/11691337)
 * [Is it possible to view the contents of files in the iOS Application sandbox while debugging?](https://stackoverflow.com/a/7716617/11691337)
+* [Xcode exception breakpoint doesn't print details of the exception being thrown](https://stackoverflow.com/a/27356008) – was a lifesaver for me once
 
 ## Articles
 * [Yet Another iOS Post About Creating Views Programmatically! - Medium](https://medium.com/@hooliooo/yet-another-ios-post-about-creating-views-programmatically-9249a7ab1e93) | [dump](https://gist.githubusercontent.com/tail-call/40f7fc21c2c96e5ecb7458546810dfca/raw/010bdda6d4777f5c0b00469749dda0ddd24187c7/ios-programmatic-views.txt)
