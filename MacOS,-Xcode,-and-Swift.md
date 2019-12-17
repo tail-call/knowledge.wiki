@@ -29,6 +29,7 @@ Apparently it may [affect compiler performance](https://stackoverflow.com/questi
 
 ## GitHub repos
 * [Clickable links in NSTextField that we deserve](https://github.com/15458434/LinkInNSTextField)
+NB: I made my own implementation meanwhile, might as well post it
 
 ## Stackoverflow answers
 * [How can I extend typed Arrays in Swift?](https://stackoverflow.com/a/33557647/11691337)
