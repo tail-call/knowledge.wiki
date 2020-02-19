@@ -14,6 +14,12 @@ let socket = require("socket.io-client")("http://www.example.com", { extraHeader
 ## Javascript remote debugging
 There's a service for that: https://console.re/
 
+## Simulating a HTTP redirect in JS
+(source: https://stackoverflow.com/a/506004)
+```javascript
+window.location.replace("https://stackoverflow.com");
+```
+
 ## Node: require JSON
 Yes, you may require JSON.
 ```javascript
