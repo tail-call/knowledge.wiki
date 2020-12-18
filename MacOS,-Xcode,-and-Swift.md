@@ -19,6 +19,9 @@ There's a default String method for that:
 https://vk.com/wall-129985061_162
 { [PNG dump](https://github.com/tail-call/knowledge-base/blob/master/img/fixing-nsview.png?raw=true) }
 
+## Lint xcodeproj after merge
+    xcodeproj show MyProject.xcodeproj
+
 ## Useful links
 * http://www.openradar.me/ – community bug tracker for Apple products since they don't have their own that's public
 * http://awesomeios.com/ – list of cool libraries and services
