@@ -48,3 +48,4 @@ NB: I made my own implementation meanwhile, might as well post it
 * [Realm Lightweight Migration
 ](https://medium.com/@shenghuawu/realm-lightweight-migration-4559b9920487)
 * [Apple's official constraints tutorial](https://developer.apple.com/library/archive/documentation/UserExperience/Conceptual/AutolayoutPG/ProgrammaticallyCreatingConstraints.html)
+* [iOS Code Signing Troubleshooting](https://developer.apple.com/library/archive/technotes/tn2250/_index.html) *([archived](https://github.com/tail-call/knowledge-base/blob/master/ios-code-signing-troubleshooting.pdf))*
