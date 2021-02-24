@@ -33,9 +33,11 @@ From [here](https://stevenpcurtis.medium.com/compare-dictionaries-with-a-value-o
 * http://www.openradar.me/ – community bug tracker for Apple products since they don't have their own that's public
 * http://awesomeios.com/ – list of cool libraries and services
 
-
 ## Why string concatenation is bad
 Apparently it may [affect compiler performance](https://stackoverflow.com/questions/39455123/how-to-avoid-force-unwrapping-a-variable#comment66231724_39455186) if overdone.
+
+## Redundant conformance in unit tests only
+This happens when you make an extension for a standard class (like `CGPoint` or `CLLocation`) to conform to a protocol (like `Encodable` or `Equatable`). Your mistake is very likely attempting to add file containing to your unit tests target. This isn't what you should do: add `@testable import ModuleName` instead. [Source](https://stackoverflow.com/a/53340922).
 
 ## GitHub repos
 * [Clickable links in NSTextField that we deserve](https://github.com/15458434/LinkInNSTextField)
