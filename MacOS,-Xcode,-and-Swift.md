@@ -22,6 +22,14 @@ https://vk.com/wall-129985061_162
 ## Lint xcodeproj after merge
     xcodeproj show MyProject.xcodeproj
 
+## Comparing [String: Any] to [String: Any]
+```swift
+public func ==(lhs: [String: Any], rhs: [String: Any] ) -> Bool {
+    return NSDictionary(dictionary: lhs).isEqual(to: rhs)
+}
+```
+From [here](https://stevenpcurtis.medium.com/compare-dictionaries-with-a-value-of-any-type-swift-3d3073f02f9e) *([archived](/tail-call/knowledge-base/blob/master/compare-dictionaries-with-a-value-of-any-type.pdf))*
+
 ## Useful links
 * http://www.openradar.me/ – community bug tracker for Apple products since they don't have their own that's public
 * http://awesomeios.com/ – list of cool libraries and services
