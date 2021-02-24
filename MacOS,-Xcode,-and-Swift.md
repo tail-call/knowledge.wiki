@@ -16,8 +16,7 @@ There's a default String method for that:
 ```
 
 ## When your custom NSTableCellView won't work
-https://vk.com/wall-129985061_162
-{ [PNG dump](https://github.com/tail-call/knowledge-base/blob/master/img/fixing-nsview.png?raw=true) }
+Try removing File's owner
 
 ## Lint xcodeproj after merge
     xcodeproj show MyProject.xcodeproj
