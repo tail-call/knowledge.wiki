@@ -10,5 +10,5 @@ My homepage: http://tail-call.ru
 * [Emacs](Emacs)
 * [git](git)
 * [Javascript](Javascript)
-* [MacOS, Xcode, and Swift](MacOS,-Xcode,-and-Swift)
+* [MacOS, iOS, Xcode, and Swift](MacOS,-iOS,-Xcode,-and-Swift)
 * [*sh and Unix](*sh-and-Unix)
