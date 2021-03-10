@@ -49,6 +49,9 @@ NB: I made my own implementation meanwhile, might as well post it
 * [Is it possible to view the contents of files in the iOS Application sandbox while debugging?](https://stackoverflow.com/a/7716617/11691337)
 * [Xcode exception breakpoint doesn't print details of the exception being thrown](https://stackoverflow.com/a/27356008) – was a lifesaver for me once
 
+## Building .frameworks
+Go to Build Settings of a .framework target, set "Skip install" to NO. Otherwise build will not produce any frameworks...
+
 ## Articles
 * [Yet Another iOS Post About Creating Views Programmatically! - Medium](https://medium.com/@hooliooo/yet-another-ios-post-about-creating-views-programmatically-9249a7ab1e93) | [dump](https://gist.githubusercontent.com/tail-call/40f7fc21c2c96e5ecb7458546810dfca/raw/010bdda6d4777f5c0b00469749dda0ddd24187c7/ios-programmatic-views.txt)
 * [Custom UIView in Swift done right](https://blog.usejournal.com/custom-uiview-in-swift-done-right-ddfe2c3080a)
