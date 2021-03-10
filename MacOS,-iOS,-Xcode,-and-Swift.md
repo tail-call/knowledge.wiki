@@ -35,6 +35,8 @@ Apparently it may [affect compiler performance](https://stackoverflow.com/questi
 ## Redundant conformance in unit tests only
 This happens when you make an extension for a standard class (like `CGPoint` or `CLLocation`) to conform to a protocol (like `Encodable` or `Equatable`). Your mistake is very likely attempting to add file containing to your unit tests target. This isn't what you should do: add `@testable import ModuleName` instead. [Source](https://stackoverflow.com/a/53340922).
 
+## Building .frameworks
+Go to Build Settings of a .framework target, set "Skip install" to NO. Otherwise build will not produce any frameworks...
 
 # Useful links
 * http://www.openradar.me/ – community bug tracker for Apple products since they don't have their own that's public
@@ -48,9 +50,6 @@ NB: I made my own implementation meanwhile, might as well post it
 * [How can I extend typed Arrays in Swift?](https://stackoverflow.com/a/33557647/11691337)
 * [Is it possible to view the contents of files in the iOS Application sandbox while debugging?](https://stackoverflow.com/a/7716617/11691337)
 * [Xcode exception breakpoint doesn't print details of the exception being thrown](https://stackoverflow.com/a/27356008) – was a lifesaver for me once
-
-## Building .frameworks
-Go to Build Settings of a .framework target, set "Skip install" to NO. Otherwise build will not produce any frameworks...
 
 ## Articles
 * [Yet Another iOS Post About Creating Views Programmatically! - Medium](https://medium.com/@hooliooo/yet-another-ios-post-about-creating-views-programmatically-9249a7ab1e93) | [dump](https://gist.githubusercontent.com/tail-call/40f7fc21c2c96e5ecb7458546810dfca/raw/010bdda6d4777f5c0b00469749dda0ddd24187c7/ios-programmatic-views.txt)
