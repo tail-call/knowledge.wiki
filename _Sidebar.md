@@ -1,1 +1,1 @@
-Error: undefined is not an object
+Please turn off the ad blocker to see the ad.
