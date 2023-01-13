@@ -1,5 +1,10 @@
 # MacOS, Xcode, and Swift
 
+## This is how you install cocoapods actually
+i guess
+
+    sudo gem install -n /usr/local/bin cocoapods
+
 ## "There was an error sending data to the itunes app store. Scheduling restart shortly" during iOS app upload
 Don't worry! Just wait and it will come away.
 
