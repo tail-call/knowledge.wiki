@@ -2,8 +2,6 @@ Welcome to [tail-call](/tail-call)'s personal knowledge base! If you think I for
 
 In another repo, I have a [miniman.sh](https://github.com/tail-call/dotfiles/blob/master/bin/miniman.sh) utility that I use to look up some commands. You may find out about something you didn't know there.
 
-My homepage: http://tail-call.ru
-
 ## Topics
 
 * [General Programming](General-Programming)
