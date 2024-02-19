@@ -12,3 +12,4 @@ My homepage: http://tail-call.ru
 * [Javascript](Javascript)
 * [MacOS, iOS, Xcode, and Swift](MacOS,-iOS,-Xcode,-and-Swift)
 * [*sh and Unix](*sh-and-Unix)
+* [SQL](SQL)
