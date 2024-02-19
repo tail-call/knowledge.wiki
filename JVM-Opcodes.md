@@ -197,7 +197,7 @@ public class Example {
 }
 ```
 
-javap
+`javap -c Example.class`
 
 ```
 Compiled from "Example.java"
