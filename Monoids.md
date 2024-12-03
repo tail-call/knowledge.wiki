@@ -1,4 +1,19 @@
-Welcome to my monoids tutorial. For reference, see "Categories for working mathematician", p.171
+# Monoids
+> A coherence theorem asserts: "Every diagram commutes"
+
+In category theory, ***monoids***, or monoidal categories,  are "categories with multiplication", as originally named by their creator, [Jean Bénabou](https://en.wikipedia.org/wiki/Jean_B%C3%A9nabou), in 1963
+
+A category theory is basically a language of diagrams [[source](https://math.ucr.edu/home/baez/)], so monoids are actually diagrams disguised as equation-like things. Even better, equation-like things and diagrams are _isomorphic_, so any diagrammatic reasoning you have to do may be augmented by categorical reasoning.
+
+As Bob Coecke [put it](https://arxiv.org/abs/0808.1032v1):
+
+> ...monoidal categories constitute the actual algebra of practicing physics.
+
+One can also say that monoidal categories constitute the algebra of practicing informatics.
+
+## Examples
+
+Taken from "Categories for working mathematician", p.171:
 
 |Monoidal category|Monoids therein|
 |-----------------|---------------|
@@ -14,4 +29,7 @@ Welcome to my monoids tutorial. For reference, see "Categories for working mathe
 |$<\textbf{Cat}, \times, \mathbf{1}>$| Strict monoidal categories|
 |$<O\textendash\mathbf{Grph}, \times_{O}, O \rightarrow O>$| Categories|
 
-As you can see from the table, it is very clear what a monoid is.
+Inside each pair of <> is listed:
+- A category's symbol (like $\textbf{Set}$ or $\textbf{Top}$)
+- A symbol for a product-like operation in the monoid
+- A symbol for a one-like object in a product-like operation in the monoid
