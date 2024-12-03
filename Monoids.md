@@ -5,6 +5,8 @@ In category theory, ***monoids***, or monoidal categories,  are "categories with
 
 A category theory is basically a language of diagrams [[source](https://math.ucr.edu/home/baez/)], so monoids are actually diagrams disguised as equation-like things. Even better, equation-like things and diagrams are _isomorphic_, so any diagrammatic reasoning you have to do may be augmented by categorical reasoning.
 
+Category theory was introduced in [3], the paper titled _General Theory of Natural Equivalences_. So another way of thinking about it is: categories are _natural equivalences_, and category theory is a theory of them.
+
 As [Bob Coecke](https://en.wikipedia.org/wiki/Bob_Coecke) put it:
 
 > ...monoidal categories constitute the actual algebra of practicing physics. [2]
@@ -34,7 +36,11 @@ Inside each pair of <> is listed:
 - A symbol for a product-like operation in the monoid
 - A symbol for a one-like object in a product-like operation in the monoid
 
+How you can apply a monoid structure to your models?
+- 
+
 # References
 
 1. "Categories for working mathematician", a book
 2. "Introducing categories to the practicing physicist", Bob Coecke, 2008. URL: https://arxiv.org/abs/0808.1032v1
+3. Eilenberg, S. and Mac Lane, S. (1945) General theory of natural equivalences. Transactions of the American Mathematical Society, 58, 231–294.
