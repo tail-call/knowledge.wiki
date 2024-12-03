@@ -1,19 +1,19 @@
 # Monoids
-> A coherence theorem asserts: "Every diagram commutes"
+> A coherence theorem asserts: "Every diagram commutes" [1]
 
 In category theory, ***monoids***, or monoidal categories,  are "categories with multiplication", as originally named by their creator, [Jean Bénabou](https://en.wikipedia.org/wiki/Jean_B%C3%A9nabou), in 1963
 
 A category theory is basically a language of diagrams [[source](https://math.ucr.edu/home/baez/)], so monoids are actually diagrams disguised as equation-like things. Even better, equation-like things and diagrams are _isomorphic_, so any diagrammatic reasoning you have to do may be augmented by categorical reasoning.
 
-As Bob Coecke [put it](https://arxiv.org/abs/0808.1032v1):
+As [Bob Coecke](https://en.wikipedia.org/wiki/Bob_Coecke) put it:
 
-> ...monoidal categories constitute the actual algebra of practicing physics.
+> ...monoidal categories constitute the actual algebra of practicing physics. [2]
 
 One can also say that monoidal categories constitute the algebra of practicing informatics.
 
 ## Examples
 
-Taken from "Categories for working mathematician", p.171:
+Taken from [1], p.171:
 
 |Monoidal category|Monoids therein|
 |-----------------|---------------|
@@ -33,3 +33,8 @@ Inside each pair of <> is listed:
 - A category's symbol (like $\textbf{Set}$ or $\textbf{Top}$)
 - A symbol for a product-like operation in the monoid
 - A symbol for a one-like object in a product-like operation in the monoid
+
+# References
+
+1. "Categories for working mathematician", a book
+2. "Introducing categories to the practicing physicist", Bob Coecke, 2008. URL: https://arxiv.org/abs/0808.1032v1
