@@ -33,6 +33,7 @@ The $\otimes$ operator (pronounced "oh, times") is an operator of parallel compo
 
 Taken from [1], p.171:
 
+_Table 1. Examples of monoids_
 |Monoidal category|Monoids therein|
 |-----------------|---------------|
 |$<\textbf{Set}, \times, 1>$| (ordinary) Monoids|
@@ -60,7 +61,7 @@ How you can apply a monoid structure to your models?
 
 A category theory is basically a language of diagrams [[source](https://math.ucr.edu/home/baez/)], so monoids are actually diagrams disguised as equation-like things. Even better, equation-like things and diagrams are _isomorphic_, so any diagrammatic reasoning you have to do may be augmented by categorical reasoning.
 
-Category theory was introduced in [3], the paper titled _General Theory of Natural Equivalences_. So another way of thinking about it is: categories are _natural equivalences_, and category theory is a theory of them.
+Category theory was introduced in [3], the paper titled _General Theory of Natural Equivalences_. So another way of thinking about it is: categories are _natural equivalences_, and category theory is a theory of them. _Natural_ means they occur naturally; a mathematician merely points out equivalence, not constructs it (and they did point out a bunch of equivalences, see Table 1).
 
 As [Bob Coecke](https://en.wikipedia.org/wiki/Bob_Coecke), a physicist, author of "Kindergarten quantum mechanics" [4], put it:
 
