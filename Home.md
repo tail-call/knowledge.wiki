@@ -14,8 +14,7 @@ In another repo, I have a [miniman.sh](https://github.com/tail-call/dotfiles/blo
 
 ## Topics
 
-<!-- I don't know why I have to append ``../'' just here and not on other items, please spare me -->
-* [Introduction to Cybernetics](../Introduction-to-Cybernetics)
+* [Introduction to Cybernetics](Introduction-to-Cybernetics)
 * [Monoids](Monoids)
 * [General Programming](General-Programming)
 * [Emacs](Emacs)
