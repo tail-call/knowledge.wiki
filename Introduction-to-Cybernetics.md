@@ -133,6 +133,113 @@
     *   **Amplification in the Brain:** The gene-pattern (limited variety) leads to the development of a brain which, through interaction with the environment (learning), develops a vastly greater regulatory capacity than could be directly encoded by the genes.
     *   **Amplifying Intelligence:** The idea that intellectual power, if viewed as the "power of appropriate selection," can also be amplified through similar staged, supplementary processes.
 
+## Formulæ
+
+**I. Notations and Basic Definitions (often foundational for later "formulae")**
+
+1.  **Transformation Notation (S.2/3, S.2/6):**
+    *   `Operand -> Transform`
+    *   `n -> n'`
+    *   `T(n)` (transform of `n` by transformation `T`)
+    *   `T²(n)` (applying `T` twice to `n`)
+
+2.  **Vector Notation (S.3/5):**
+    *   `(a₁, a₂, ..., aₙ)`
+
+3.  **Parameter/Input Notation (S.4/2):**
+    *   `Rₐ: n' = n + a` (Transformation `R` depends on parameter `a`)
+
+**II. Formulae and Calculational Methods**
+
+1.  **Calculating Higher Powers of Algebraic Transformations (S.2/13):**
+    *   **Principle:** If `n' = f(n)`, then `n'' = f(n') = f(f(n))`.
+    *   **Example Proof/Demonstration:**
+        *   If `T` is `n' = n + 1`, then `T²` (denoted by `n''`) is `n'' = (n+1) + 1 = n + 2`.
+        *   If `T` is `n' = 2n - 3`, then `T²` is `n'' = 2(n') - 3 = 2(2n-3) - 3 = 4n - 9`.
+
+2.  **Condition for Equilibrium (S.5/3):**
+    *   For a discrete transformation `T`: `T(x) = x`.
+    *   For vector states `(x,y)` and transformation `x' = f(x,y)`, `y' = g(x,y)`:
+        `x = f(x,y)`
+        `y = g(x,y)`
+    *   For continuous systems (differential equations): `dx/dt = 0`, `dy/dt = 0`, etc. for all variables.
+
+3.  **Condition for Stability under Displacement (S.5/6):**
+    *   An equilibrium state `a` is stable under displacement `D` if:
+        `lim (n→∞) TⁿD(a) = a`
+
+4.  **Logarithmic Measure of Variety (Bits) (S.7/7):**
+    *   `Variety = log₂N` (where N is the number of distinguishable elements)
+
+5.  **Logarithm Base Conversion (S.7/7):**
+    *   `logьN = (logₐN) / (logₐb)`
+    *   Specifically: `log₂N = 3.322 log₁₀N`
+
+6.  **Calculating Equilibrium Populations in a Markov Chain (S.9/6):**
+    *   If `dB, dW, dP` are proportions, at equilibrium `dB' = dB`, etc.
+    *   Leads to a system of linear equations, e.g.:
+        `0 = –3/4 dB + 3/4 dW + 1/8 dP`
+        (plus other equations from the transition matrix, and `dB + dW + dP = 1` or `100` if total is fixed).
+
+7.  **Matrix Evolution of Markov Chain Populations (Ex. 9/6/8):**
+    *   If `D` is the column vector of populations and `M` is the transition matrix:
+        `D' = MD`
+        `D⁽ⁿ⁾ = MⁿD`
+
+8.  **Shannon's Entropy (H) (S.9/11):**
+    *   `H = – Σ pᵢ log pᵢ` (sum over all states `i`)
+        (Base of log determines units, e.g., base 2 for bits)
+
+9.  **Average Entropy of a Markov Chain (S.9/12):**
+    *   Calculated as the weighted average of the entropies of each column (or row, depending on matrix convention) in the transition probability matrix, where the weights are the equilibrial probabilities of being in the state corresponding to that column/row.
+    *   `H_average = Σ p_j * H_j` (where `p_j` is equilibrial probability of state `j`, and `H_j` is entropy of transitions *from* state `j`).
+
+10. **Equivocation (Noise Measure) (S.9/21):**
+    *   `Equivocation = H(x,y) - H(y)`
+        Where `H(x,y)` is the entropy of the joint probabilities of symbol `x` sent and symbol `y` received (i.e., `– ΣΣ p(xᵢ,yⱼ) log p(xᵢ,yⱼ)`).
+        And `H(y)` is the entropy of the probabilities of symbol `y` received (i.e., `– Σ p(yⱼ) log p(yⱼ)`).
+
+11. **Rate of Information Transmission (Corrected for Noise) (S.9/21):**
+    *   `Rate = H(x) - Equivocation`
+        (Where `H(x)` is the entropy of the source).
+
+**III. Conceptual Laws and Theorems (with their "proofs" being logical deductions from definitions)**
+
+1.  **Variety in Single-Valued Transformations (S.7/22):**
+    *   **Law:** The variety in a set of states, when operated on by a single-valued transformation, cannot increase and usually decreases.
+    *   **Proof/Reasoning:** A single-valued transformation can map multiple input states to a single output state (confluence of arrows in a kinematic graph), but cannot map a single input state to multiple output states (divergence is impossible for single-valued). Thus, distinctions can be lost but not created.
+
+2.  **Law of Experience (Decay of Variety with Input) (S.7/25):**
+    *   **Law:** A uniform change at the inputs of a set of (identical) transducers tends to drive the set's variety in state down. Or, information put in by change at a parameter tends to destroy and replace information about the system’s initial state.
+    *   **Proof/Reasoning:** If an input `P₁` causes states to converge to a small set of equilibria, and then a new input `P₂` is applied, the states from `P₁`'s equilibria will be further transformed by `P₂`, potentially converging further, especially if `P₁`'s equilibria fall into the same basin(s) under `P₂`.
+
+3.  **Fundamental Law of Transmission of Variety (S.8/11):**
+    *   **Law:** The variety in a receiving system U after one step of interaction with a transmitting system T cannot increase by more than the variety already present in T (if measured logarithmically, `V_U(final) ≤ V_U(initial) + V_T`).
+    *   **Proof/Reasoning:** Each distinct state in U can transition to at most `V_T` new states (since there are `V_T` different transformations in U determined by T's states). Summing over all `V_U(initial)` states gives the maximum possible final variety.
+
+4.  **Channel Capacity Limit (S.8/13):**
+    *   **Law:** A transducer (channel) with `r` possible states cannot transmit variety at more than `log₂r` bits per step.
+    *   **Corollary:** Given long enough, any transducer (with `r` > 1) can transmit any amount of variety.
+    *   **Proof/Reasoning:** This follows from the previous law applied iteratively.
+
+5.  **Feedback and Variety (S.8/16):**
+    *   **Law:** In a determinate system, feedback does not lead to a regenerative increase in variety of states (over a set of replicates).
+    *   **Proof/Reasoning:** If initial variety is only in T (U parts all same), then for each distinct T-state, the (T,U) system is absolute and follows one trajectory. No new variety can be created.
+
+6.  **Equilibrium in Part and Whole (S.5/12, also for Markovian S.12/14):**
+    *   **Law:** A whole system (of coupled parts A and B) is at a state of equilibrium if and only if each part is at a state of equilibrium in the conditions provided by the other part.
+    *   **Proof/Reasoning:** If the whole is unchanging, its parts (A's state, B's state, A's input from B, B's input from A) must be unchanging. Conversely, if each part is in equilibrium given the (constant) input from the other, neither will change, so the whole won't change.
+
+7.  **Law of Requisite Variety (S.11/7, S.11/8):**
+    *   **Law (Logarithmic):** The minimum variety of outcomes `V₀` is `Vᴅ - Vʀ` (where `Vᴅ` is variety of disturbances, `Vʀ` is variety of regulator's responses). "Only variety can destroy variety."
+    *   **Law (Entropy):** The minimum entropy of outcomes `H(E)` is `H(D) - H(R)` (under certain simplifying conditions, like `Hᴅ(R)=0`).
+    *   **Proof/Reasoning (Tabular):** Based on the possible arrangements in a D x R outcome table. If R has `c` choices and D has `r` disturbances, R can map at best `c` of D's disturbances to one outcome, the next `c` to another, etc., requiring at least `r/c` distinct outcomes.
+    *   **Proof/Reasoning (Entropy):** Based on algebraic identities of entropies, e.g., `H(D) + Hᴅ(R) = H(R) + Hʀ(D) = H(R,D)`, and the condition `Hʀ(E) ≥ Hʀ(D)`.
+
+8.  **Shannon's Theorem 10 (Error-Free Transmission) (S.9/22, S.9/17):**
+    *   **Theorem Statement (Conceptual):** If a channel has capacity `C` and a source has entropy `H`, and if `C > H`, then by appropriate coding, messages can be transmitted with an arbitrarily small frequency of errors. Or, if noise introduces equivocation `E`, and channel capacity is increased by at least `E`, errors can be made arbitrarily small.
+    *   **Proof:** Ashby refers to Shannon's book for the proof, but explains its implications.
+
 # References
 
 1. Ashby, W. R. (1956). An introduction to cybernetics. Chapman & Hall. Retrieved from http://pcp.vub.ac.be/books/IntroCyb.pdf
