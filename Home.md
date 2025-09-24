@@ -11,6 +11,7 @@ If you think I forgot to provide a source link anywhere, please [file an issue](
 
 ## Topics
 
+* [Probabilities](Probabilities)
 * [Introduction to Cybernetics](Introduction-to-Cybernetics)
 * [Monoids](Monoids)
 * [General Programming](General-Programming)
