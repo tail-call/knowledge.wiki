@@ -1,6 +1,6 @@
-Source: Models for the Game of Liar's Dice
-Authors: Christopher P. Ferguson and Thomas S. Ferguson
-Abstract: An explicit multimove game of competition where a player must occasionally lie and the other must detect the lie is solved.
+- Source: Models for the Game of Liar's Dice
+- Authors: Christopher P. Ferguson and Thomas S. Ferguson
+- Abstract: An explicit multimove game of competition where a player must occasionally lie and the other must detect the lie is solved.
 
 ## 2. The Liar's Die Game:
 As an introductory example for this class of games, we consider the game in which there is just one die. Player I rolls the die and observes the outcome, a random integer $X(1)$ taking the values from 1 to 6 with equal probabilities. Then, based on $X(1)$, player I chooses an integer $y(1)$ between 1 and 6 inclusive and makes the claim that the $X(1)$ is (at least) $y(1)$. Then, player II announces whether he doubts or believes I's claim. If II doubts I's claim, then II wins if $X(1) < y(1)$, and I wins otherwise. If II believes, then the game is played over with the roles of the players reversed. Player II rolls the die but this time II must claim a number that is higher than the number previously claimed by his opponent. Thus, II observes a random integer $X(2)$ between 1 and 6, chooses a number $y(2) > y(1)$, and claims that $X(2) \ge y(2)$. Play proceeds similarly in subsequent rounds. If either player claims 6, then the opponent may as well doubt the claim, since that gives the only possible way to win.
