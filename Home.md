@@ -12,6 +12,7 @@ If you think I forgot to provide a source link anywhere, please [file an issue](
 ## Topics
 
 * [Probabilities](Probabilities)
+* [CVs of Cool People](CVs-of-Cool-People)
 * [Introduction to Cybernetics](Introduction-to-Cybernetics)
 * [Monoids](Monoids)
 * [General Programming](General-Programming)
