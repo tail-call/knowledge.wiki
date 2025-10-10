@@ -1,0 +1,2 @@
+- [Yigal Duppen](https://yduppen.home.xs4all.nl/)
+- [Nathaniel G. Smith](https://vorpus.org/)
