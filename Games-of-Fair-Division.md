@@ -1,0 +1,122 @@
+GAMES AND ECONOMIC BEHAVIOR 9, 191–204 (1995)
+
+# Games of Fair Division*
+
+**KOICHI TADENUMA**
+Department of Economics, Hitotsubashi University, 2-1 Naka, Kunitachi, Tokyo 186, Japan
+
+AND
+
+**WILLIAM THOMSON**
+Department of Economics, University of Rochester, Rochester, New York 14627
+Received May 28, 1991
+
+> We consider the problem of fairly allocating an indivisible good to one of several agents equally entitled to it when monetary compensations to the others are possible. Our primary normative concept is no-envy. First, we show that there is no non-manipulable selection from the no-envy solution. Then we study the direct revelation games associated with subsolutions of the no-envy solution. The set of equilibrium allocations of any one of them coincides with the set of envy-free allocations for the true preferences. Journal of Economic Literature Classification Numbers: C72, D63, D71, D82.
+> $\quad\quad$ © 1995 Academic Press, Inc.
+
+# 1. INTRODUCTION
+
+It is now well understood that on many economic domains of interest, any allocation rule satisfying minimal efficiency and distributional requirements is subject to manipulation: configuration of preferences exist such that, assuming that all but one agent announce their preferences truthfully, the last agent can gain by misrepresenting his. A great variety of such results have been established.
+
+However, the natural follow-up question is rarely asked: if a rule is manipulable, how manipulable is it? Assuming now all agents to behave strategically, how far will the rule take us from the allocations it would have selected under truthful behavior? It is widely believed that manipulation will often cause efficiency to fail, even if the rule was designed to select efficient allocations, as most rules of interest do, and that in addition, the distributional objective the rule embodies will not be attained. But few studies of these issues have actually been undertaken. A notable exception is Hurwicz (1978), who studies the manipulability of the Walrasian rule. Thomson (1984, 1987, 1988) analyzes the manipulability of classes of rules satisfying efficiency and individual rationality, or equity, requirements. An important literature devoted to the manipulability of planning procedures, most of which focuses on the equilibria of "instantaneous" games played at each step of the procedure, should also be mentioned, as well as several contributions to the manipulability of solutions to the matching problem; references here are Roth (1984), Gale and Sotomayor (1985), and Zhou (1991b). The object of the present paper is to pursue this line of research.
+
+Specifically, we consider the problem of fairly allocating a single indivisible good to one of several agents assumed to have equal rights on this good, monetary transfers being available to compensate the agents that do not receive the good. Our central normative concept is no-envy (Foley, 1967): an allocation is envy-free if no agent prefers the bundle of anyone else to his own. Since the set of envy-free allocations is often large (like the set of individually rational allocations, in situations where an initial allocation is given), a problem of selection arises. This problem was addressed by Alkan, Demange, and Gale (1991), Tadenuma and Thomson (1991a, 1991b, 1993), and Aragones (1992), who proposed a variety of selections, advocating some of them on the basis of intuitive considerations of fairness, and deriving others from axiomatic considerations. Instead of having to study the manipulability of each possible selection, we will be able, however, to establish results that hold for **all** selections.
+
+Indeed, after showing that no subsolution of the no-envy solution is immune to manipulation, we ask how manipulable such allocation rules are likely to be. We prove that all of them are **equivalent under manipulation**: given any two such solutions, the sets of equilibrium allocations of their associated manipulation games are identical. Moreover, this (common) set of equilibrium allocations is the set of envy-free allocations for the **true preferences**!
+
+One negative conclusion to be drawn from our analysis is that the search for appealing selections from the no-envy solution is rendered totally moot by strategic behavior.
+
+But on the positive side, our results indicate the need to go beyond the impossibility theorems that are common in the literature on strategy-proofness. These theorems only state that the list of truthful announcements is not an equilibrium of the direct revelation game associated with a given solution. When we ask, What are the equilibria, then? we find that in some situations, they can be identified and that the associated equilibrium allocations still bear an interesting relation to the allocations that were intended. Some, in fact the main, properties of the solution may well be preserved.
+
+In order to establish these results, we have to develop equilibrium notions that are appropriate for games with an outcome correspondence (as opposed to function). In general, equilibrium can be defined in several ways for such games and one should expect the results to depend on the equilibrium notion used. However, in the present situation, no ambiguity arises from having to work with an outcome correspondence.
+
+---
+
+# 2. THE MODEL
+
+There are two goods. One is indivisible (job, house, contract) and can be attributed to only one agent. The other is infinitely divisible and can be used for compensations. We refer to it as "money." There is a set $N = \{1, \dots, n\}$ of agents. For each $i \in N$, the consumption space of agent $i$ is the set of pairs $(\delta_i, m_i) \in \{0,1\} \times \mathbb{R}$: $(0, m_i)$ is the bundle containing only $m_i$ units of money and $(1, m_i)$ is the bundle made up of the object together with $m_i$ units of money. Note that no restriction in sign is imposed on the consumption of money. For each $i \in N$, agent $i$'s preference ordering $R_i$ (with associated indifference and strict preference relations denoted by $I_i$ and $P_i$, respectively) is assumed to be continuous and strictly monotonic in money and to satisfy the following "compensation assumption": for all $\delta_i, \delta_j \in \{0, 1\}$, $\delta_i \neq \delta_j$ and for all $m_i \in \mathbb{R}$, there is $m_j$ such that $(\delta_i, m_i)I_i(\delta_j, m_j)$. Let $\mathbb{R}$ be the class of all such preference orderings. Let $M$ be the amount of money available. We assume $M$ to be known and fixed. Therefore, an economy is completely specified by a list $R \in \mathbb{R}^n$. A feasible allocation is a list $z = (z_i)_{i \in N} = (\delta_i, m_i)_{i \in N} \in [\{0, 1\} \times \mathbb{R}]^n$ such that $\sum (\delta_i, m_i) = (1, M)$: $\delta_i = 1$ if agent $i$ is the "winner" and $\delta_i = 0$ if agent $i$ is a "loser." Let $Z$ be the set of feasible allocations. A solution is a correspondence $\varphi: \mathbb{R}^n \to Z$ that associates with each $R \in \mathbb{R}^n$ a nonempty subset of $Z$. Each of the points in $\varphi(R)$ is interpreted as one desirable way of allocating the resources.
+
+Let $P$ be the **Pareto solution**: $P(R) = \{z \in Z | \not\exists z' \in Z \text{ with } [\forall i \in N, z'_i R_i z_i] \text{ and } [\exists i \in N \text{ s.t. } z'_i P_i z_i]\}$.
+
+The fairness notion that we consider is well known (Foley, 1967): $z \in Z$ is **envy-free** for $R \in \mathbb{R}^n$ if for all $i, j \in N, z_i R_i z_j$. Let $F(R)$ be the set of envy-free allocations of $R$.
+
+Under the assumptions on preferences made above, there always exist envy-free allocations. (This follows from Alkan, Demange, and Gale, 1991; a direct proof is given in Tadenuma and Thomson, 1993). Also, it is easy to see that any envy-free allocation is efficient. (This follows from Svensson, 1983.) The following useful facts concerning the structure of the set of envy-free allocations are discussed in Tadenuma and Thomson (1993): this set can essentially (i.e., up to permutations of bundles leaving all agents indifferent) be parameterized by the amount of money the winner receives. There is indeed an interval $[\underline{w}, \bar{w}]$ of amounts of money received by the winner at allocations in $F(R)$. The allocation attributing $(1, \underline{w})$ to him and $(0, (M-\underline{w})/(n-1))$ to each of the losers is the worst for him and the best for the losers in that set, whereas the opposite holds for the allocation attributing $(1, \bar{w})$ to him and $(0, (M-\bar{w})/(n-1))$ to each of the losers. The former is obtained when the winner is indifferent between what he receives and what each of the losers receives. At the latter, (at least) one of the losers is indifferent between what he receives and what the winner receives. Given $z \in F(R)$, we sometimes designate by $m_w$ the amount of money received by the winner at $z$, and by $m_l$ the amount of money received by each of the losers; we also write $z_i = (1, m_{w_i})$ and $z_j = (0, m_{l_j})$.
+
+It follows from the above paragraph that for most economies, there is a continuum of (non Pareto-indifferent) envy-free allocations, and the problem of selection arises. A variety of approaches to this problem can be taken. As mentioned earlier, several authors have defined selections from the no-envy solution and motivated them on the basis of elementary considerations of fairness. In Tadenuma and Thomson (1993), we followed an axiomatic approach and looked for selections satisfying alternative sets of conditions. These conditions led to characterizations of a certain single-valued solution that will be discussed again in Section 5. Here, however, we do not commit ourselves to a particular solution. Instead, we establish results that hold for arbitrary selections of the no-envy solution.
+
+# 3. THE MANIPULABILITY OF SOLUTION CORRESPONDENCES
+
+Let $\varphi: \mathbb{R}^n \to Z$ be a solution. If $\varphi$ is **manipulable**, we would like to ascertain the extent of its manipulability. We propose to do this by identifying the set of equilibrium allocations of a "manipulation game" associated with $\varphi$ in a natural way. In this game, strategies are preference announcements and the outcome corresponding to a given list of announcements is obtained by applying $\varphi$ itself. Such games are often called "direct revelation games." Our objective is to identify strategy combinations satisfying the usual best response property and to describe the resulting outcomes in terms of the true preferences. However, a difficulty immediately comes up: $\varphi$ may not be single-valued. In fact, most solutions in economics are not single-valued. How should the notion of a "best response" be defined then? There are of course some cases where $\varphi$ is, if not single-valued, at least "essentially" single-valued: if two allocations are $\varphi$-optimal for some economy, i.e., $z, z' \in \varphi(R)$ for some $R \in \mathbb{R}^n$, then they are Pareto-indifferent: $z_i I_i z'_i$ for all $i \in N$. However, Pareto-indifference of the elements of $\varphi(R)$ holds for the list of announced preferences $R$, but not in general for the list of true preferences. So, even then, the problem of multi-valuedness has to be confronted. Thomson (1984, 1987, 1988) studies the manipulability of solutions in classical exchange economies and proposes several extensions of the notion of a Nash equilibrium to deal with this problem. It turns out that in some interesting situations, only one equilibrium notion survives a natural test described in the next paragraph. This will be the case here as well. Therefore we will define only that notion and provide a justification for its use in a lemma (Lemma 3).
+
+Let $(R, z) \in \mathbb{R}^n \times Z$ with $z \in \varphi(R)$ be given. Given $R \in \mathbb{R}^n$, $i \in N$, and $R'_i \in \mathbb{R}$, the notation $(R'_i, R_{-i})$ designates the list $R$ after the replacement of its $i$th component $R_i$ by $R'_i$. Say that $(R, z)$ is a **Nash equilibrium** of the game $(\mathbb{R}^n, \varphi)$ played in $R^0 \in \mathbb{R}^n$ if for all $i \in N$, for all $R'_i \in \mathbb{R}$ with $R'_i \neq R_i$, and for all $z' \in \varphi(R'_i, R_{-i})$, $z_i R_i z'_i$. A possible difficulty with this definition is that it may be too restrictive. It disqualifies any pair $(R, z)$ such that for some $z' \in \varphi(R'_i, R_{-i})$, $z'_i P_i z_i$, although there might be many other allocations $z'' \in \varphi(R'_i, R_{-i})$ such that $z_i P_i z''_i$. Then, one should perhaps not expect agent $i$ to think that $R'_i$ is a better response than $R_i$ against $R_{-i}$. Of course, this will depend on how these comparisons of sets are made. However, we need not be concerned about this possibility here: indeed, if a strategy $R'_i \in \mathbb{R}$ is available to agent $i \in N$ so that for some $z' \in \varphi(R'_i, R_{-i}), z'_i P_i z_i$, then in fact some other strategy $\tilde{R}_i \in \mathbb{R}$ is also available to him such that for all $z'' \in \varphi(\tilde{R}_i, R_{-i}), z''_i P_i z_i$ (this is the content of Lemma 3). So $R_i$ could certainly not be considered to be a best response, and our equilibrium notion is indeed justified.
+
+# 4. THE MAIN RESULTS
+
+Say that a solution $\varphi$ on $\mathbb{R}^n$ is **manipulable** if for some economy $R^0 \in \mathbb{R}^n$, and for all allocations $z \in \varphi(R^0)$, some agent $i \in N$ has available a strategy $R'_i \in \mathbb{R}$ such that he would strictly prefer all allocations $z' \in \varphi(R'_i, R_{-i})$ to $z$ according to his true preferences $R^0_i$. This is the definition used by Hurwicz (1972).
+
+The first main result of this paper (Theorem 1) is an impossibility of a form with which many readers will be familiar: on our domain, there is **no non-manipulable subsolution of the no-envy solution**. A special case of this result for the two-agent case was established by Alkan, Demange, and Gale (1991). For economic environments, the first theorem of that kind was established by Hurwicz (1972): in two-person classical exchange economies, there is no non-manipulable subsolution of the individually rational and efficient solution. Of particular relevance here is the following result: in two-person classical exchange economies there is no non-manipulable subsolution of the envy-free and efficient solution (Thomson, 1987). A recent result, also for two-person classical exchange economies, is due to Zhou (1991a). It implies both Hurwicz' and Thomson's impossibilities. The most general result of this kind is due to Barberà and Jackson (1991).
+
+The second main result of this paper (Theorem 2) is that all selections from the no-envy solution are **equivalent from the viewpoint of manipulation**. For each economy, the set of equilibrium allocations of the manipulation game associated with any such selection played in that economy coincides with its set of true envy-free allocations.
+
+Lemmas 1 and 2 below describe simple but very useful implications of no-envy. For each $R_i \in \mathbb{R}^n$, let $m_w(R_i), m_l(R_i) \in \mathbb{R}$ be such that $(1, m_w(R_i))I_i(0, m_l(R_i))$ and $m_w(R_i) + (n - 1)m_l(R_i) = M$. Since each $R_i$ is continuous and strictly monotone with respect to the consumption of the divisible good and satisfies the compensation assumption, $m_w(R_i)$ and $m_l(R_i)$ exist and are unique.
+
+**LEMMA 1.** *For all $R \in \mathbb{R}^n$, for all $i \in N$, and for all $z \in F(R)$, either $z_i = (0, m_l)$ for $m_l = m_l(R_i)$ or $z_i = (1, m_w)$ for $m_w = m_w(R_i)$.*
+
+**LEMMA 2.** *Let $R \in \mathbb{R}^n$ and $z \in F(R)$. Let $i \in N$ be the winner at $z$. Then*
+> *(i) $m_w(R) = \min_{j \in N} m_w(R_j)$ and $m_w(R_i) \leq m_w \leq \min_{j \neq i} m_w(R_j)$ and*
+> *(ii) $\max_{j \neq i} m_l(R_j) \leq m_l \leq m_l(R_i)$.*
+
+**THEOREM 1.** *There is no non-manipulable subsolution of the no-envy solution.*
+
+**LEMMA 3.** *Let $R \in \mathbb{R}^n$, $z \in F(R)$, and $i \in N$ be given. If there are $R'_i \in \mathbb{R}$ and $z' \in F(R'_i, R_{-i})$ such that $z'_i P_i z_i$, then there is $\tilde{R}_i \in \mathbb{R}$ such that for all $z'' \in F(\tilde{R}_i, R_{-i}), z''_i P_i z_i$.*
+
+Let $E_{\varphi}(R^0) = \{(R, z) \in \mathbb{R}^n \times Z | z \in \varphi(R) \text{ and } \forall i \in N, \forall R'_i \in \mathbb{R} \text{ with } R'_i \neq R_i, \forall z' \in \varphi(R'_i, R_{-i}), z_i R_i z'_i\}$ be the set of **Nash equilibria** of the game $(\mathbb{R}^n, \varphi)$ played in $R^0$, and let $E^*_{\varphi}(R^0) = \{z \in Z | \exists R \in \mathbb{R}^n \text{ such that } (R, z) \in E_{\varphi}(R^0)\}$ be the corresponding set of **Nash equilibrium allocations**.
+
+The next property of solutions is that any agent can be the tie-break winner for some preference profile at any level of money.
+
+**Non-discrimination.** *For all $i \in N$, for all $m_0 \in \mathbb{R}$, there exist $R \in \mathbb{R}^n$, $j \in N$, $j \neq i$, and $z \in \varphi(R)$ such that $m_0 = m_w(R_i) = m_w(R_j) = \min_{k \in N} m_w(R_k)$, and $z_i = (1, m_0)$.*
+
+We are now ready for our second main result, stating the equivalence under manipulation of all subsolutions of the no-envy solution satisfying non-discrimination.
+
+**THEOREM 2.** *Let $\varphi: \mathbb{R}^n \to Z$ be a subsolution of the no-envy solution satisfying non-discrimination. Then the set of Nash equilibrium allocations of the direct revelation game associated with $\varphi$ played in each economy in $\mathbb{R}^n$ coincides with the set of envy-free allocations of that economy.*
+
+---
+
+**THEOREM 3.** *Same as Theorem 2 with **strong Nash equilibrium** replacing Nash equilibrium.*
+
+Thus the set of strong Nash equilibrium allocations of the game also coincides with the set of envy-free allocations. For a general study of such "double implementation" in Nash and strong Nash equilibrium, we refer the reader to Suh (1993).
+
+# 5. IMPLEMENTING THE NO-ENVY SOLUTION
+
+In this section, we establish a useful implication of Theorem 2 for the implementation of the no-envy solution.
+
+The following property of solutions has been central in the study of implementation. A solution $\varphi$ is **monotonic** if whenever an allocation is $\varphi$-optimal for some economy, it remains $\varphi$-optimal for the economy obtained by changing preferences in such a way that the allocation does not fall in anybody's estimation. Let $Z_i$ be the set of consumptions that are the $i$th component of some feasible allocation (here $Z_i = \{0, 1\} \times \mathbb{R}$). Given $z \in Z$, $R' \in \mathbb{R}^n$ is obtained from $R \in \mathbb{R}^n$ by a **monotonic transformation at $z$** if for all $i \in N, \{z'_i \in Z_i | z'_i R'_i z_i\} \supseteq \{z'_i \in Z_i | z'_i R_i z_i\}$.
+
+**Monotonicity (Maskin, 1977).** *For all $R, R' \in \mathbb{R}^n$, for all $z \in \varphi(R)$, if $R'$ is obtained from $R$ by a monotonic transformation at $z$, then $z \in \varphi(R')$.*
+
+It is easy to see that the no-envy solution is monotonic (and that under our assumptions so is the Pareto solution). We show next that there is essentially no proper monotonic subsolution of the no-envy solution. We write "essentially" because this result also involves the following very natural and mild condition of **complete indifference** (it is met by all the solutions that have been discussed in the literature): if an allocation is such that all agents are indifferent between all of its components, then it is $\varphi$-optimal.
+
+**Complete indifference:** *For all $R \in \mathbb{R}^n$, for all $z \in Z$, if for all $i, j \in N, z_i I_i z_j$, then $z \in \varphi(R)$.*
+
+**LEMMA 4.** *If a solution satisfies monotonicity and complete indifference, then it contains the no-envy solution.*
+
+Let $\varphi: \mathbb{R}^n \to Z$ be a solution. Say that $\varphi$ is **implementable** (in Nash equilibrium) if there exists a game form $(S, h)$, where $S = S_1 \times \dots \times S_n$ and $h: S \to Z$ such that for each economy $R \in \mathbb{R}^n$, the set of Nash equilibrium allocations of $(S, h)$ played in $R$ coincides with $\varphi(R)$. Maskin (1977) showed that if $\varphi$ is implementable, then $\varphi$ is monotonic. He also showed that monotonicity, together with a certain condition of *no veto power* (if an alternative is at the top of the preferences of all but possibly one agent, then it is $\varphi$-optimal), is a sufficient condition for $\varphi$ to be implementable. His proof is constructive. He provided an algorithm that, for each implementable solution, produces a game that does implement it. In the present context, **no veto power** is vacuously satisfied, since there is no alternative satisfying the hypothesis of the condition. Also, as already pointed out, the no-envy solution is monotonic. Therefore, it is **implementable**. However, Lemma 4 implies that essentially **no proper subsolution of the no-envy solution is implementable**.
+
+In order to implement the no-envy solution, we could of course use the game that results by operating Maskin's algorithm. Unfortunately, in this game, strategies are complicated since they include a complete description of the economy. Several authors (Saijo, 1988; McKelvey, 1989) have succeeded in reducing the complexity of Maskin's strategy spaces but the strategy spaces they use remain large. We show next how the no-envy solution can in our context be implemented by a game in which each agent announces a single number. This notion of implementation is of course based on the variant of the concept of Nash equilibrium used in the previous analysis.
+
+This simple implementation is obtained as a corollary of Theorem 2, by noting that it applies to a particular selection from the no-envy solution whose computation requires the knowledge of only one number for each agent. This solution was obtained by Tadenuma and Thomson (1993) in an axiomatic study of the problem of selection. It can be characterized on the basis of certain consistency and population-monotonicity conditions. It is defined by systematically picking the envy-free allocation at which the amount of money of the winning bundle is smaller than that at any other envy-free allocation.
+
+**DEFINITION.** *Given $R \in \mathbb{R}^n$, $\varphi^*(R) = \{z \in F(R) | m_w \leq m'_{w} \text{ for all } z' \in F(R)\}$.*
+
+Alternatively, $z \in \varphi^*(R)$ if $z_i = (1, m_w(R_i))$ for $i \in N$ such that $m_w(R_i) \leq m_w(R_j)$ for all $j \in N$ and $z_j = (0, m_l(R_j))$ for all $j \in N, j \neq i$. In order to define $\varphi^*$, only one number is required of each agent $i \in N$, namely $m_w(R_i)$. Given all the desirable properties satisfied by $\varphi^*$, it is, of course, a great disappointment that it should be manipulable. However, it permits the following very simple implementation of the no-envy solution.
+
+**COROLLARY TO THEOREM 2.** *The no-envy solution is implemented by the direct revelation game associated with $\varphi^*$. In that game, each agent is required to announce a single number.*
+
+# 6. CONCLUDING COMMENTS
+
+We have shown that under manipulation, all selections from the no-envy solution behave identically. The negative aspect of this conclusion is that the problem of selection has no solution immune to manipulation. The positive aspect is that the allocations obtained at equilibrium do satisfy the no-envy condition for the true preferences. As a result, our basic distributional objective of no-envy is attained and since here no-envy implies efficiency, manipulation does not lead to violations of efficiency, contrarily to what might have been expected.
+
+These conclusions should reinforce our initial statements. Most of the literature on the problem of manipulation has consisted of general results of the kind: there is no solution such that, in its induced direct revelation game, it is always in the interest of each agent to tell the truth if all other agents already do. The next question, What happens if all agents manipulate? is rarely addressed. The answer to this question is sometimes much less disappointing. This is certainly the case in the model examined here.
+
+---
+*(Omitted Appendix and References for brevity and focus on core content, as the full OCR transcript was provided.)*
